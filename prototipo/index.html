@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card - YoVoy</title>
+    <link rel="stylesheet" href="indeex.css">
+    <link rel="icon" href="images/bus_proyect.svg">
+</head>
+<body>
+    <main class="login-card">
+        <!-- Passenger Header -->
+        <header>
+            <h1>YoVoy User</h1>
+            <p>Log in to check bus routes and your card balance</p>
+        </header>
+        <!-- Action points directly to inicio_pagina.html -->
+        <form action="inicio_pagina.html" method="get">
+            <!-- Using .coolinput, .text, and .input classes for styling -->
+            <div class="coolinput">
+                <label for="email" class="text">Email or Card Number:</label>
+                <input type="text" id="email" name="email" class="input" placeholder="Enter your email or card number" required>
+            </div>
+            <div class="coolinput">
+                <label for="password" class="text">Password:</label>
+                <input type="password" id="password" name="password" class="input" placeholder="Enter your password" required>
+            </div>
+            <!-- Clean submit button -->
+            <button type="submit">Log In</button>
+            <!-- Link to create an account -->
+            <div class="register-link">
+                <p>Don't have an account? <a href="create_cuenta.html">Sign up here</a></p>
+            </div>
+        </form>
+        <footer>
+            <p>Integrative Project - Universidad Tecnológica El Retoño</p>
+        </footer>
+    </main>
+</body>
+</html>
